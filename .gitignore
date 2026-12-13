@@ -155,3 +155,19 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Expo and native build output
+.expo/
+.expo-shared/
+web-build/
+android/.gradle/
+android/app/build/
+ios/build/
+ios/Pods/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+*.pem
+*service-account*.json
